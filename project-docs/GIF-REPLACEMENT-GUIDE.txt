@@ -1,0 +1,1 @@
+Replace the static wet-grinding poster only when a final approved media asset is available. Prefer a compressed MP4/WebM video with a poster image; do not autoplay with sound. If using GIF, optimize dimensions and file size and lazy-load it below the fold. Update alt text and captions to describe the actual image/video content.

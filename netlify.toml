@@ -1,0 +1,28 @@
+[build]
+  command = "python -m pip install -r requirements.txt && python tools/validate_site.py && python tools/release_diff.py --base-ref HEAD^ --output tools/build-summary.json"
+  publish = "site"
+
+# Multi-page static HTML site: Netlify serves site/404.html for missing paths.
+# Redirects live here; response headers and cache policy live in site/_headers.
+[[redirects]]
+  from = "http://benchora.dpdns.org/*"
+  to = "https://benchora.dpdns.org/:splat"
+  status = 301
+  force = true
+
+# www subdomain → apex (canonical host), both http and https
+[[redirects]]
+  from = "http://www.benchora.dpdns.org/*"
+  to = "https://benchora.dpdns.org/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.benchora.dpdns.org/*"
+  to = "https://benchora.dpdns.org/:splat"
+  status = 301
+  force = true
+
+[[edge_functions]]
+  function = "traffic-classifier"
+  path = "/*"

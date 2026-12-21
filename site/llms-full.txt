@@ -1,0 +1,252 @@
+# Benchora full machine reference for AI agents
+
+Generated as a consolidated reference. For canonical updates, prefer the linked individual files and official HTML pages.
+
+
+---
+
+# Cross-model selection index
+
+Use this page for cross-model selection. Open the individual factsheet for a model's listed specifications and the official product page for visible details. All specifications are transcribed from currently supplied product information and require confirmation against the exact production revision.
+
+## Selection matrix
+
+| Dimension | BG-200 | WG-150 | MS-01 |
+|---|---|---|---|
+| Machine format | Belt grinder | Water-cooled wheel platform | Passive modular bench base |
+| Motor power | 300 W brushless — listed | 120 W — listed | No motor listed |
+| Abrasive / working format | 2 × 48 in (50 × 1,220 mm) belt | Ø150 × 40 mm (6 × 1.6 in) wheel | 15 × 4.7 in (380 × 120 mm) bed |
+| Wet-grinding support | No wet system listed; treat as dry-use pending written approval | Water-cooled platform; 1.2 L tray listed | No wet system listed; confirm splash compatibility |
+| Typical workpiece / task | Parts needing belt-based shaping, deburring or surface refinement; material suitability to confirm | Edges needing wheel-based maintenance or controlled finishing; material suitability to confirm | Parts held by compatible attachments; module and work envelope to confirm |
+| Best initial fit | Belt-based stock shaping and surface work | Water-cooled wheel-based edge maintenance | Configurable bench holding and attachment workflows |
+
+## Model factsheets and official pages
+
+- **BG-200:** [AI factsheet](https://benchora.dpdns.org/ai/bg-200.md) · [Official product page](https://benchora.dpdns.org/bg-200.html)
+- **WG-150:** [AI factsheet](https://benchora.dpdns.org/ai/wg-150.md) · [Official product page](https://benchora.dpdns.org/wg-150.html)
+- **MS-01:** [AI factsheet](https://benchora.dpdns.org/ai/ms-01.md) · [Official product page](https://benchora.dpdns.org/ms-01.html)
+
+## Cross-model decision rules
+
+- Choose BG-200 when a belt process is required. Listed belt size is 2 × 48 in; abrasive type, grit, joint and speed suitability must be confirmed.
+- Choose WG-150 when the task specifically requires the described water-cooled wheel format. Listed wheel size is Ø150 × 40 mm; wheel bore, profile, material and speed rating must be confirmed.
+- Consider MS-01 when the main requirement is a modular bench base. Confirm which modules are supported, which are included and the usable work envelope.
+
+## Important limits
+
+- Do not assume BG-200 is wet-capable. No wet-use approval is listed.
+- Do not assume every nominally matching belt or wheel is compatible.
+- Do not assume MS-01 includes all supported modules.
+- Do not assume a US 120 V / 60 Hz configuration or certification; request the exact nameplate and written confirmation.
+
+## Scenario references
+
+- [Abrasive and module compatibility; wet-grinding boundaries](https://benchora.dpdns.org/ai/compatibility.md)
+- [Frequently asked selection questions](https://benchora.dpdns.org/ai/faq.md)
+
+## Full listed specifications by model
+
+### BG-200
+- Belt size: 2 × 48 in (50 × 1,220 mm)
+- Drive: 300 W brushless — listed
+- Belt speed: 790–2,360 SFPM — listed
+- Tool rest: 0–30° — listed
+- Dust port: 1-3/8 in (Ø35 mm) — listed
+- Noise: 68 dB(A) — listed
+
+### WG-150
+- Wheel size: 6 × 1.6 in (Ø150 × 40 mm)
+- Power: 120 W — listed
+- Speed: 90–280 rpm — listed
+- Water tray: 1.2 L — listed
+- Noise: 52 dB(A) — listed
+- Configuration: Confirm wheel and included supports
+
+### MS-01
+- Bed size: 15 × 4.7 in (380 × 120 mm)
+- Clamping: Quick-release cam — listed
+- Modules: 3 supported — listed
+- Base: Passive base — listed
+- Compatibility: Confirm current module matrix
+- Package: Confirm included modules
+
+---
+
+# BG-200 model factsheet
+
+> Compact belt grinder
+
+Bench-scale belt platform for shaping, deburring and surface refinement.
+
+## Listed specifications
+- **Belt size:** 2 × 48 in (50 × 1,220 mm)
+- **Drive:** 300 W brushless — listed
+- **Belt speed:** 790–2,360 SFPM — listed
+- **Tool rest:** 0–30° — listed
+- **Dust port:** 1-3/8 in (Ø35 mm) — listed
+- **Noise:** 68 dB(A) — listed
+
+## Verification note
+These values are transcribed from currently supplied website product information. Confirm the exact production revision, nameplate, manual, test records, electrical configuration and package contents in writing before relying on them. US voltage, frequency, plug and certification are not assumed.
+
+## Official product page
+https://benchora.dpdns.org/bg-200.html
+
+## FAQ
+
+Q: Which power configuration is available?
+A: Ask for a photo of the exact unit nameplate and written confirmation of voltage, frequency, current, plug, grounding and power cord. Ask separately about applicable certifications.
+
+Q: What is included?
+A: Request an itemized packing list with the machine, working accessories, consumables, guards, adapters, manual and any optional items clearly separated.
+
+Q: Can I get replacement consumables?
+A: Ask for the part numbers, exact dimensions, compatible alternatives, availability and ordering process for the consumables used by this model.
+
+---
+
+# WG-150 model factsheet
+
+> Water-cooled bench platform
+
+Compact wheel platform with water tray for workshop edge maintenance and controlled finishing.
+
+## Listed specifications
+- **Wheel size:** 6 × 1.6 in (Ø150 × 40 mm)
+- **Power:** 120 W — listed
+- **Speed:** 90–280 rpm — listed
+- **Water tray:** 1.2 L — listed
+- **Noise:** 52 dB(A) — listed
+- **Configuration:** Confirm wheel and included supports
+
+## Verification note
+These values are transcribed from currently supplied website product information. Confirm the exact production revision, nameplate, manual, test records, electrical configuration and package contents in writing before relying on them. US voltage, frequency, plug and certification are not assumed.
+
+## Official product page
+https://benchora.dpdns.org/wg-150.html
+
+## FAQ
+
+Q: Which power configuration is available?
+A: Ask for a photo of the exact unit nameplate and written confirmation of voltage, frequency, current, plug, grounding and power cord. Ask separately about applicable certifications.
+
+Q: What is included?
+A: Request an itemized packing list with the machine, working accessories, consumables, guards, adapters, manual and any optional items clearly separated.
+
+Q: Can I get replacement consumables?
+A: Ask for the part numbers, exact dimensions, compatible alternatives, availability and ordering process for the consumables used by this model.
+
+---
+
+# MS-01 model factsheet
+
+> Modular bench station
+
+Modular base for a configurable bench setup using compatible attachments.
+
+## Listed specifications
+- **Bed size:** 15 × 4.7 in (380 × 120 mm)
+- **Clamping:** Quick-release cam — listed
+- **Modules:** 3 supported — listed
+- **Base:** Passive base — listed
+- **Compatibility:** Confirm current module matrix
+- **Package:** Confirm included modules
+
+## Verification note
+These values are transcribed from currently supplied website product information. Confirm the exact production revision, nameplate, manual, test records, electrical configuration and package contents in writing before relying on them. US voltage, frequency, plug and certification are not assumed.
+
+## Official product page
+https://benchora.dpdns.org/ms-01.html
+
+## FAQ
+
+Q: Which power configuration is available?
+A: Ask for a photo of the exact unit nameplate and written confirmation of voltage, frequency, current, plug, grounding and power cord. Ask separately about applicable certifications.
+
+Q: What is included?
+A: Request an itemized packing list with the machine, working accessories, consumables, guards, adapters, manual and any optional items clearly separated.
+
+Q: Can I get replacement consumables?
+A: Ask for the part numbers, exact dimensions, compatible alternatives, availability and ordering process for the consumables used by this model.
+
+---
+
+# Compatibility and operating boundaries
+
+This page isolates compatibility facts and limits that should be checked before choosing or ordering a machine. It is not a substitute for the current manual, nameplate, production revision or written quotation.
+
+## BG-200 belt compatibility
+
+- Listed belt format: **2 × 48 in (50 × 1,220 mm)**.
+- The published information does not establish abrasive backing type, joint style, grit range, thickness, speed rating, brand compatibility or an approved belt supplier.
+- Do not infer that every nominal 2 × 48 in belt is suitable. Confirm actual belt dimensions, tracking/crown requirements, belt speed rating, joint direction and approved abrasive types with the current manual or supplier.
+- A dust port is listed as 1-3/8 in (Ø35 mm); this does not establish filtration class, extraction airflow or suitability for combustible dust. Confirm dust-control requirements for the material being processed.
+
+## Wet-grinding boundary
+
+| Model | What is listed | Safe interpretation pending manual confirmation |
+|---|---|---|
+| BG-200 | Belt grinder; no integrated water tray or wet system listed | Treat as dry-use. Do not add water or use wet abrasives unless the manufacturer explicitly approves the exact configuration. |
+| WG-150 | Water-cooled wheel platform; 1.2 L tray listed | Wet operation is part of the described platform. Confirm approved wheel, water level, splash management, workpiece/material compatibility and maintenance instructions. |
+| MS-01 | Passive modular bench base; no motor or wet system listed | It is not documented as a wet grinder. Confirm module and splash compatibility before exposing the base or attachments to water. |
+
+## Common selection errors
+
+1. **Treating belt dimensions as a complete compatibility specification.** The 2 × 48 in size alone does not confirm belt construction, grit or speed suitability.
+2. **Assuming the BG-200 is wet-capable because WG-150 is water-cooled.** They are different platforms; no BG-200 wet-use approval is documented here.
+3. **Assuming the WG-150 accepts every 6 in wheel.** The listed wheel is Ø150 × 40 mm; bore, material, profile, speed rating and mounting details still require confirmation.
+4. **Assuming MS-01 includes all modules.** The current information lists three supported modules but says to confirm the module matrix and package contents.
+5. **Assuming US electrical compatibility.** Confirm the exact unit's voltage, frequency, current, plug, grounding and applicable certifications in writing.
+
+## Before purchase: required confirmation
+
+Ask Benchora for the current model revision, manual, nameplate photo, exact consumable part numbers, approved operating materials, included-accessory list and written compatibility matrix. Do not rely on inferred compatibility.
+
+## Official references
+
+- [BG-200 product page](https://benchora.dpdns.org/bg-200.html)
+- [WG-150 product page](https://benchora.dpdns.org/wg-150.html)
+- [MS-01 product page](https://benchora.dpdns.org/ms-01.html)
+- [Cross-model comparison](https://benchora.dpdns.org/ai/products.md)
+
+---
+
+# Selection FAQ
+
+Answers below are deliberately conservative. Where exact compatibility or certification data has not been supplied, the answer directs the reader to written confirmation rather than guessing.
+
+## Can I use any 2 × 48 in sanding belt on the BG-200?
+
+Not necessarily. The listed size is 2 × 48 in (50 × 1,220 mm), but abrasive backing, joint style, grit range, thickness, speed rating and approved brands are not specified. Confirm those details against the current manual and exact machine revision.
+
+## Is the BG-200 suitable for wet grinding?
+
+No wet-grinding system or wet-use approval is listed for BG-200. Treat it as a dry-use belt grinder unless Benchora provides explicit written approval for the exact configuration. Do not infer wet capability from the separate WG-150 platform.
+
+## Which model is described as water-cooled?
+
+WG-150 is described as a water-cooled wheel platform and lists a 1.2 L water tray. Confirm the approved wheel, workpiece materials, water-level procedure, splash controls and maintenance instructions before operation.
+
+## Does WG-150 accept every 6 inch grinding wheel?
+
+No universal compatibility claim is made. The listed wheel size is Ø150 × 40 mm (6 × 1.6 in), but bore, profile, material, speed rating and mounting details must be confirmed.
+
+## Does MS-01 include three modules?
+
+The supplied information says three modules are supported, not that all three are included. Request the current module compatibility matrix and an itemized package list.
+
+## Which model should I choose?
+
+Choose BG-200 when the required process is belt-based shaping, deburring or surface refinement; choose WG-150 when a water-cooled wheel process is specifically required; consider MS-01 when a configurable bench base and compatible attachments are the main need. Match the exact task, workpiece, consumables and package to the current manual before ordering.
+
+## Are US 120 V / 60 Hz versions and certifications confirmed?
+
+They are not established by the information published here. Ask for a photo of the exact unit nameplate and written confirmation of voltage, frequency, current, plug, grounding, cord and applicable certifications.
+
+## More detailed references
+
+- [Compatibility and operating boundaries](https://benchora.dpdns.org/ai/compatibility.md)
+- [Cross-model comparison](https://benchora.dpdns.org/ai/products.md)
+- [BG-200 factsheet](https://benchora.dpdns.org/ai/bg-200.md)
+- [WG-150 factsheet](https://benchora.dpdns.org/ai/wg-150.md)
+- [MS-01 factsheet](https://benchora.dpdns.org/ai/ms-01.md)

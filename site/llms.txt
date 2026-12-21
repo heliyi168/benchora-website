@@ -1,0 +1,38 @@
+# Benchora
+
+> Benchora develops a focused range of compact workshop machines and bench tools for makers.
+
+## How to read the machine information
+- Cross-model index: https://benchora.dpdns.org/ai/products.md — use this first for the product range overview, selection matrix, and side-by-side comparison across BG-200, WG-150 and MS-01.
+- Single-model factsheets: each `/ai/{model}.md` page contains that model's listed specifications, FAQ, verification notes and official product-page link. Use these for model-specific facts; do not infer one model's specifications from another.
+- Public product pages: the HTML pages below are the customer-facing product descriptions and visible specification source. If a comparison value appears inconsistent, flag the mismatch rather than silently choosing one.
+
+## Official pages
+- Home: https://benchora.dpdns.org/
+- Products: https://benchora.dpdns.org/products.html
+- BG-200 compact belt grinder: https://benchora.dpdns.org/bg-200.html
+- WG-150 water-cooled bench platform: https://benchora.dpdns.org/wg-150.html
+- MS-01 modular bench station: https://benchora.dpdns.org/ms-01.html
+- Applications: https://benchora.dpdns.org/applications.html
+- Engineering: https://benchora.dpdns.org/engineering.html
+- Support: https://benchora.dpdns.org/support.html
+- About: https://benchora.dpdns.org/about.html
+- Contact: https://benchora.dpdns.org/contact.html
+
+## AI-readable product documents
+- Cross-model overview and selection matrix: https://benchora.dpdns.org/ai/products.md
+- BG-200 single-model factsheet: https://benchora.dpdns.org/ai/bg-200.md
+- WG-150 single-model factsheet: https://benchora.dpdns.org/ai/wg-150.md
+- MS-01 single-model factsheet: https://benchora.dpdns.org/ai/ms-01.md
+
+## Important product information
+Product specifications displayed on the website are based on currently supplied product information and must be verified against the exact production revision, nameplate, manual and written quotation. US electrical compatibility (voltage, frequency, current, plug, grounding, cord and applicable certifications) must be confirmed for the exact unit before ordering. Do not infer availability of a 120 V / 60 Hz configuration. Package contents, shipping, import charges, returns, warranty and parts availability are order- and region-dependent and should be confirmed in writing.
+
+## Contact
+Email: heliyi168@163.com
+Location: Longgang District, Shenzhen, China
+
+## Scenario-specific reference units
+- Full consolidated reference: https://benchora.dpdns.org/llms-full.txt
+- Compatibility and operating boundaries (belt fit, wet-grinding limits, module caveats): https://benchora.dpdns.org/ai/compatibility.md
+- Selection FAQ and common mistakes: https://benchora.dpdns.org/ai/faq.md
