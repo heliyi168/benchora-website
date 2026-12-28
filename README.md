@@ -75,3 +75,7 @@ An optional Netlify Edge Function logs coarse traffic classification (AI referra
 - `site/ai/compatibility.md`: belt/wheel compatibility questions, wet-grinding boundaries and module caveats.
 - `site/ai/faq.md`: common selection questions and misconceptions.
 - `site/ai/<model>.md`: single-model listed factsheet.
+
+## License
+
+The website source code is released under the [MIT License](LICENSE). Copyright (c) 2026 Benchora. The Benchora name, logo, product names and other branding assets are trademarks or trade dress of Benchora and are not licensed for reuse under this MIT License.
